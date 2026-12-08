@@ -28,15 +28,30 @@ An interactive Streamlit application provides a simple interface for users to en
 - Streamlit
 - Joblib
 
+## 📚 Dataset Source and Attribution
+
+This project uses the **NSL-KDD Network Intrusion Detection Dataset**, a benchmark dataset for evaluating network intrusion detection systems.
+
+**Dataset source:** Canadian Institute for Cybersecurity, University of New Brunswick.
+
+**Official dataset page:**  
+https://www.unb.ca/cic/datasets/nsl.html
+
+**Research paper reference:**
+
+Tavallaee, M., Bagheri, E., Lu, W., & Ghorbani, A. (2009). *A Detailed Analysis of the KDD CUP 99 Data Set.* IEEE Symposium on Computational Intelligence for Security and Defense Applications (CISDA).
+
+The dataset is included with attribution in accordance with the original distributor's stated terms.
+
 ## ⚙️ Machine Learning Workflow
 
 1. Data loading and exploration
 2. Data preprocessing and cleaning
-3. Categorical feature encoding
+3. Categorical feature encoding using OneHotEncoder
 4. Training and testing data preparation
 5. ExtraTreesClassifier model development
 6. Hyperparameter tuning using RandomizedSearchCV
-7. Model evaluation
+7. Model evaluation using classification metrics
 8. Model serialization using Joblib
 9. Streamlit application development
 
@@ -79,7 +94,8 @@ Network_Anomaly_Detection/
 ├── network_anomaly_detection_model.pkl
 ├── confusion_matrix.png
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ## 💻 Installation and Setup
@@ -87,13 +103,13 @@ Network_Anomaly_Detection/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Praveen3267/network-anomaly-detection-system.git
 ```
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd Network_Anomaly_Detection
+cd network-anomaly-detection-system
 ```
 
 ### 3. Install Dependencies
